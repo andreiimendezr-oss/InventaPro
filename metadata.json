@@ -1,0 +1,6 @@
+{
+  "name": "InventaPro",
+  "description": "Plataforma inteligente de gestión de inventarios para crear, organizar y administrar tu negocio desde cero con asistente de IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
